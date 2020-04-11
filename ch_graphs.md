@@ -1,6 +1,6 @@
 ## Create graphs
 
-
+![Graph](https://github.com/delmar74/py_algorithms/blob/master/graph_example.png)
 
 ```python
 n = 10     # number of nodes
