@@ -1,7 +1,5 @@
 ## Create graphs
 
-![Graph](https://github.com/delmar74/py_algorithms/blob/master/graph_example.png)
-
 ```python
 n = 10     # number of nodes
 edges = [(1,2), (1,3), (3,4),(4,5)] ]     # edges (nodes from 1 to 10)
@@ -16,3 +14,5 @@ for i in range(m):
 print(g)
 # [{1, 2}, {0}, {0, 3}, {2, 4}, {3}, set(), set(), set(), set(), set()]
 ```
+
+![Graph](https://github.com/delmar74/py_algorithms/blob/master/graph_example.png)
