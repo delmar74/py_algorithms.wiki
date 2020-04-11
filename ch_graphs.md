@@ -15,4 +15,4 @@ print(g)
 # [{1, 2}, {0}, {0, 3}, {2, 4}, {3}, set(), set(), set(), set(), set()]
 ```
 
-![Graph](https://github.com/delmar74/py_algorithms/blob/master/graph_example.png)
+![Graph](https://github.com/delmar74/py_algorithms/blob/master/graph.png)
