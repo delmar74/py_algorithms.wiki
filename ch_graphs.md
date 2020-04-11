@@ -12,5 +12,5 @@ for i in range(m):
   g[v2-1].add(v1-1)
 
 print(g)
-[{1, 2}, {0}, {0, 3}, {2, 4}, {3}, set(), set(), set(), set(), set()]
+# [{1, 2}, {0}, {0, 3}, {2, 4}, {3}, set(), set(), set(), set(), set()]
 ```
