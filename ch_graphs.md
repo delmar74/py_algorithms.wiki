@@ -1,5 +1,7 @@
 ## Create graphs
 
+
+
 ```python
 n = 10     # number of nodes
 edges = [(1,2), (1,3), (3,4),(4,5)] ]     # edges (nodes from 1 to 10)
