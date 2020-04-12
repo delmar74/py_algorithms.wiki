@@ -11,7 +11,7 @@ for i in range(m):
   g[v1-1].add(v2-1)                     # change nodes (from 0 to 9)
   g[v2-1].add(v1-1)
 
-print(g)
+print(g)  # index - nodes, value - connected nodes
 # [{1, 2}, {0}, {0, 3}, {2, 4}, {3}, set(), set(), set(), set(), set()]
 ```
 
